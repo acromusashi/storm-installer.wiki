@@ -3,3 +3,4 @@
 [storm-installer-0.8.1_1.el6.x86_64.zip](https://www.dropbox.com/s/8d0b5rufbhwatcc/storm-installer-0.8.1_1.el6.x86_64.zip)  
 [storm-installer-0.8.2_1.el6.x86_64.zip](https://www.dropbox.com/s/ggcmy9hjyvq3abd/storm-installer-0.8.2_1.el6.x86_64.zip)  
 [storm-installer-0.9.0rc2_1.el6.x86_64.zip](https://www.dropbox.com/s/3i8hbv5tt3nn1dx/storm-installer-0.9.0rc2_1.el6.x86_64.zip)  
+[storm-installer-0.9.0rc3_1.el6.x86_64.zip](https://www.dropbox.com/s/cyrbxn9q0cet2na/storm-installer-0.9.0rc3_1.el6.x86_64.zip)  
