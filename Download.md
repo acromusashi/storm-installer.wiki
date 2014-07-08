@@ -6,3 +6,4 @@
 [storm-installer-0.9.0rc3_1.el6.x86_64.zip](https://drive.google.com/file/d/0B2BKfU2Wd_kCZGR3dnluLTVxdWM/edit?usp=sharing)  
 [storm-installer-0.9.0-1.el6.x86_64.zip](https://drive.google.com/file/d/0B2BKfU2Wd_kCWlpCM0RqVFhQNkE/edit?usp=sharing)  
 [storm-installer-0.9.1-incubating-1.el6.x86_64.zip](https://drive.google.com/file/d/0B2BKfU2Wd_kCQjdBYmkwdFBUT0E/edit?usp=sharing)
+[storm-installer-0.9.2-incubating-1.el6.x86_64.zip](https://drive.google.com/file/d/0B2BKfU2Wd_kCbFZPcVREQlB2Y28/edit?usp=sharing)
